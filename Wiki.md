@@ -1,4 +1,4 @@
-Figures!
+# Figures!
 
 Salary distribution
 ![Salary distribution](https://i.imgur.com/ucCGzwU.png)
